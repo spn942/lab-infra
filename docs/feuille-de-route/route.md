@@ -16,12 +16,12 @@ Quelques idées, en suivant les cours de Microsoft Learn (Préparation de l'AZ 8
 - [x] Mettre en place un DHCP relay pour le sous réseau poste
 - [x] Réserver certaines adresses IP 
 - [x] Créer mon premier client avec lequel je vais tenter de joindre le domaine
-- [ ] Utiliser la méthode recommandée par Microsoft pour organiser ses groupes, OU et users (AGDLP)
-- [ ] Créer quelques GPO
-- [ ] Déployer une application par GPO
+- [x] Utiliser la méthode recommandée par Microsoft pour organiser ses groupes, OU et users (AGDLP)
+- [X] Créer quelques GPO
 - [ ] Installer outils RSAT
 - [ ] Test Utilisation RSOP
 - [ ] Partage SMB / permission NTFS (serveur de fichiers)
+- [ ] Déployer une application par GPO
 - [ ] Ajouter un client Linux
 - [ ] IIS
 - [ ] Sauvegarde
@@ -34,7 +34,7 @@ Quelques idées, en suivant les cours de Microsoft Learn (Préparation de l'AZ 8
 
 Notions supplémentaires (AZ-802) : 
 
-riorité	Notion à ajouter	Exercice pratique
+	Notion à ajouter	Exercice pratique
 1	Délégation de contrôle AD	Créer un groupe Helpdesk pouvant réinitialiser les mots de passe dans une OU, sans être Domain Admin
 2	FGPP (Fine-Grained Password Policy)	Appliquer une stratégie de mots de passe différente aux administrateurs et aux utilisateurs standards
 3	Bulk Management PowerShell	Créer plusieurs utilisateurs depuis un CSV et automatiser leur gestion
