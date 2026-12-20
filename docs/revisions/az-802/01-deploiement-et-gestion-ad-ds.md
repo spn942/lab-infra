@@ -40,7 +40,7 @@ Forêt : contoso.com
     └── adatum.com (domaine racine d'arborescence)
 ```
 
-Une forêt peut contenir plusieurs arborescences et domaines. En pratique, une organisation utilise généralement une seule forêt.
+Une forêt peut contenir plusieurs arborescences et domaines. En pratique, une organisation utilise généralement une seule forêt. Voir [l’organisation des OU du lab](../../windows/05-creation-groupes-et-ous.md#organisation-du-lab).
 
 ## 3. Base de données AD DS et réplication
 
@@ -134,7 +134,7 @@ Dans une même forêt, les approbations entre domaines sont automatiquement :
 5. Les domaines d'une forêt partagent un **schéma et une configuration communs**.
 6. Le **catalogue global** permet les recherches à l'échelle de la forêt.
 7. Les **sites et sous-réseaux** représentent l'organisation physique du réseau.
-8. Les **GPO** permettent d'appliquer des paramètres de configuration et de sécurité.
+8. Les **GPO** permettent d’appliquer des paramètres de configuration et de sécurité. Voir les [GPO testées dans le lab](../../windows/06-configuration-gpo.md).
 9. Les **rôles FSMO** réservent certaines opérations à des DC particuliers.
 10. Les **approbations** établissent des chemins d'authentification entre domaines, sans remplacer les autorisations.
 
@@ -152,7 +152,9 @@ Dans une même forêt, les approbations entre domaines sont automatiquement :
 Le déploiement se fait en deux étapes :
 
 1. **Installer le rôle AD DS** sur Windows Server.
-2. **Promouvoir le serveur en contrôleur de domaine** avec l'assistant de configuration AD DS.
+2. **Promouvoir le serveur en contrôleur de domaine** avec l’assistant de configuration AD DS.
+
+Ces deux étapes sont illustrées dans le [déploiement d’AD DS sur DC01](../../windows/02-installation-active-directory.md).
 
 Installer le rôle seul ne suffit pas : le serveur n'est pas encore un DC.
 
@@ -173,7 +175,7 @@ Installer le rôle seul ne suffit pas : le serveur n'est pas encore un DC.
 #### 3. Méthodes de déploiement
 
 - **Windows Server avec interface graphique** : Gestionnaire de serveur ou Windows Admin Center.
-- **Server Core** : PowerShell, Windows Admin Center ou outils d'administration distants (RSAT).
+- **Server Core** : PowerShell, Windows Admin Center ou outils d’administration distants (RSAT).
 - **Installation à partir d'un support (IFM)** : réduit le trafic réseau lors de l'ajout d'un DC sur un site distant disposant d'une liaison WAN limitée.
 
 #### 4. Contrôleurs de domaine en filiale : RODC

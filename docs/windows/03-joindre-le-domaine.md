@@ -3,19 +3,19 @@ Je vais suivre ce cheminement :
 - [x] Créer une nouvelle VM sous Windows 11 Pro
 - [x] Pinger le routeur
 - [x] Pinger le DC
-- [x] Ajouter le DC en tant que serveur DNS (pour pouvoir résoudre lab.dom)
-- [x] Ajouter le port du routeur comme passerelle 
+- [x] Ajouter le DC en tant que serveur DNS pour résoudre le [domaine `lab.dom`](02-installation-active-directory.md#configuration-dactive-directory)
+- [x] Ajouter le port du routeur comme [passerelle](../reseau/01-plan-adressage.md#passerelles) 
 - [x] Joindre le domaine
 
 
-- [x] Vérifier que CLIENT01 apparaît dans Active Directory
+- [x] Vérifier que `PC01` apparaît dans Active Directory
 - [x] Vérifier la résolution DNS du domaine avec nslookup
-- [x] Se connecter à CLIENT01 avec un compte du domaine
+- [x] Se connecter à `PC01` avec un compte du domaine
 - [x] Créer un utilisateur Active Directory et tester sa connexion
 - [x] Vérifier le contrôleur de domaine utilisé avec echo %LOGONSERVER%
-- [x] Vérifier la communication entre CLIENT01 et DC01
-- [ ] Créer une OU et y déplacer CLIENT01
-- [ ] Créer une première GPO et vérifier son application avec gpresult /r
+- [x] Vérifier la communication entre `PC01` et `DC01`
+- [ ] [Créer une OU](05-creation-groupes-et-ous.md#organisation-du-lab) et [y déplacer `PC01`](06-configuration-gpo.md#test-sur-un-poste-du-service-marketing)
+- [x] Créer une première GPO et [vérifier son application avec `gpresult /r`](06-configuration-gpo.md#vérification-sur-le-poste-client)
 
 ## Captures
 
@@ -31,6 +31,8 @@ Depuis DC01 (`10.0.1.10`), les pings vers la passerelle `10.0.1.1` et le client 
 
 ![Pings réussis depuis DC01 vers la passerelle et le client](../problemes-rencontres/images/ping-dc/pings-reussis.png)
 
+Le [diagnostic du problème de ping depuis DC01](../problemes-rencontres/ping-dc.md) retrace les tests qui ont permis de rétablir cette communication.
+
 ### Création d'un utilisateur de test dans Active Directory
 
 L'utilisateur « test user » apparaît dans Active Directory.
@@ -42,3 +44,5 @@ L'utilisateur « test user » apparaît dans Active Directory.
 Dans la session du client, `whoami` renvoie `lab\test.user` et `echo %LOGONSERVER%` affiche `\\DC01` : la session utilise le compte du domaine et DC01 comme serveur de connexion.
 
 ![Session lab\test.user et serveur de connexion DC01](images/connexion_compte_test_ad.png)
+
+La suite montre le [passage de `PC01` en DHCP](04-installation-configuration-dhcp.md#vérification-du-dhcp-sur-le-client).

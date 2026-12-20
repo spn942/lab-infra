@@ -2,7 +2,7 @@
 
 ## Installation d'AD DS
 
-- J'ouvre **Server Manager** sur DC01.
+- J’ouvre **Server Manager** sur DC01.
 - Je sélectionne **Add Roles and Features**.
 - J'installe le rôle **AD DS (Active Directory Domain Services)**.
 
@@ -19,4 +19,6 @@
 - Je conserve les emplacements par défaut de la base de données AD DS et de SYSVOL.
 - Je vérifie les prérequis, puis je lance l'installation.
 - Je laisse DC01 redémarrer pour terminer la promotion.
+
+La suite se trouve dans [Jonction d’un client au domaine](03-joindre-le-domaine.md).
 

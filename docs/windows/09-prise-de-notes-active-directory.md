@@ -9,6 +9,8 @@ En entreprise, je travaille sur un domaine enfant d'une arboerscence qui n'est p
 
 relations d'approbations
 
+Voir la [synthèse sur les relations d’approbation](../revisions/az-802/01-deploiement-et-gestion-ad-ds.md#7-relations-dapprobation-trusts).
+
 
 
 

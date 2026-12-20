@@ -9,7 +9,7 @@ de l'infrastructure avant leur interconnexion par pfSense.
 
 ## Réseaux virtuels
 
-Les sous réseaux sont matérialisés par des réseaux virtuels VMnet. Chaque réseau VMnet représente un switch. Des VLAN ainsi qu'un switch seront peut être utilisés plus tard pour rendre le tout plus clair.
+Les [sous-réseaux du plan d’adressage](01-plan-adressage.md#sous-réseaux) sont matérialisés par des réseaux virtuels VMnet. Chaque réseau VMnet représente un switch. Des VLAN ainsi qu'un switch seront peut être utilisés plus tard pour rendre le tout plus clair.
 
 | VMnet | Usage | Réseau | Masque | DHCP VMware |
 |---|---|---|---|---|
@@ -23,8 +23,7 @@ Les réseaux internes sont configurés en Host-only.
 L'adaptateur virtuel de l'hôte est désactivé afin que la machine
 physique ne soit pas directement connectée aux réseaux internes du lab.
 
-Le service DHCP de VMware est désactivé afin que l'attribution des
-adresses IP soit gérée par l'infrastructure du lab.
+Le service DHCP de VMware est désactivé afin que les adresses IP soient attribuées par le [serveur DHCP Windows](../windows/04-installation-configuration-dhcp.md).
 
 ## Accès WAN
 
@@ -55,4 +54,4 @@ La machine virtuelle pfSense possède plusieurs interfaces réseau :
 
 ![Interfaces VMware de pfSense](images/pfsense/pfsense-network-adapters.png)
 
-La suite se trouve dans [Installation et configuration de pfSense](configuration-pfsense.md).
+La suite se trouve dans [Installation et configuration de pfSense](04-configuration-pfsense.md).

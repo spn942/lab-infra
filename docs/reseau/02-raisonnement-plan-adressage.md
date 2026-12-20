@@ -18,7 +18,7 @@ On utilise un pool d’adresses IP privées non routables sur Internet, défini 
 - Limiter la portée des broadcasts (niveau 3) ;
 - Permettre l’agrégation de routes afin de réduire le nombre d’entrées dans les tables de routage et de simplifier le routage.
 
-Pour ce lab, on utilisera du FLSM afin de rester proche de ce qui a été vu en formation. Le VLSM pourra être étudié plus tard.
+Pour ce lab, on utilisera du FLSM afin de rester proche de ce qui a été vu en formation. Le VLSM pourra être étudié plus tard. Le [tableau des sous-réseaux](01-plan-adressage.md#sous-réseaux) récapitule le découpage retenu.
 
 ## Réseau
 

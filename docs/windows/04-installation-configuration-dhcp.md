@@ -1,6 +1,6 @@
 ﻿# Installation et configuration du DHCP
 
-Dans `lab.dom`, `DC01` attribue les adresses IPv4 aux postes du réseau `10.0.0.0/24`. Comme le serveur est sur un autre sous-réseau, pfSense relaie les requêtes DHCP.
+Dans `lab.dom`, `DC01` attribue les adresses IPv4 aux postes du [réseau `10.0.0.0/24`](../reseau/01-plan-adressage.md#sous-réseaux). Comme le serveur est sur un autre sous-réseau, pfSense relaie les requêtes DHCP.
 
 ```mermaid
 flowchart LR
@@ -50,7 +50,7 @@ Le serveur communique ces options aux clients lors de l’attribution du bail (�
 
 ## Configuration du relais DHCP sur pfSense
 
-Dans **Services → DHCP Relay**, j’active le relais DHCP (*IP helper*) avec **Enable DHCP Relay**.
+Dans **Services → DHCP Relay** sur [pfSense](../reseau/04-configuration-pfsense.md#interfaces-et-adresses-dans-pfsense), j’active le relais DHCP (*IP helper*) avec **Enable DHCP Relay**.
 
 | Champ pfSense | Valeur |
 | --- | --- |

@@ -26,22 +26,29 @@ Enfin, bien plus tard, je souhaiterais découvrir et comprendre le DevOps, ou es
 
 ### Réseau
 
-- [Plan d'adressage](docs/reseau/plan-adressage.md)
-- [Raisonnement du plan d'adressage](docs/reseau/raisonnement-plan-adressage.md)
-- [Configuration réseau VMware](docs/reseau/configuration-vmware.md)
-- [Installation et configuration de pfSense](docs/reseau/configuration-pfsense.md)
+1. [Plan d'adressage](docs/reseau/01-plan-adressage.md)
+2. [Raisonnement du plan d'adressage](docs/reseau/02-raisonnement-plan-adressage.md)
+3. [Configuration réseau VMware](docs/reseau/03-configuration-vmware.md)
+4. [Installation et configuration de pfSense](docs/reseau/04-configuration-pfsense.md)
 
 ### Windows Server et Active Directory
 
-- [Installation et configuration de DC01](docs/windows/installation-dc01.md)
-- [Installation d'AD DS et promotion en contrôleur de domaine](docs/windows/installation-active-directory.md)
-- [Jonction d'un client au domaine](docs/windows/joindre-le-domaine.md)
-- [Commandes PowerShell utiles](docs/windows/commandes-powershell-utiles.md)
-- [Prise de notes Active Directory](docs/windows/prise-de-notes-active-directory.md)
+1. [Installation et configuration de DC01](docs/windows/01-installation-dc01.md)
+2. [Installation d'AD DS et promotion en contrôleur de domaine](docs/windows/02-installation-active-directory.md)
+3. [Jonction d'un client au domaine](docs/windows/03-joindre-le-domaine.md)
+4. [Installation et configuration du DHCP](docs/windows/04-installation-configuration-dhcp.md)
+5. [Création des OU et des groupes Active Directory](docs/windows/05-creation-groupes-et-ous.md)
+6. [Premiers réglages de stratégie de groupe (GPO)](docs/windows/06-configuration-gpo.md)
+7. [Installation des outils RSAT sur PC01](docs/windows/07-installation-rsat-pc01.md)
+8. [Commandes PowerShell utiles](docs/windows/08-commandes-powershell-utiles.md)
+9. [Prise de notes Active Directory](docs/windows/09-prise-de-notes-active-directory.md)
+10. [Montage et initialisation du disque de données](docs/windows/10-montage-initialisation-disque.md)
+11. [Configuration du serveur de fichiers](docs/windows/11-configuration-serveur-de-fichiers.md)
 
 ### Problèmes rencontrés
 
 - [Diagnostic et résolution du problème de ping depuis DC01](docs/problemes-rencontres/ping-dc.md)
+- [GPO de verrouillage absente de gpresult](docs/problemes-rencontres/gpo-verrouillage-express.md)
 
 ### Révisions
 

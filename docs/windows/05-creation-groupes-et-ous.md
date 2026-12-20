@@ -22,6 +22,8 @@ Dans l’OU `LAB`, j’ai séparé les comptes utilisateurs et ordinateurs de ch
 
 ![Arborescence des OU sous LAB et groupes de sécurité dans l’OU GROUPS](images/ou-et-groupes-lab-dom.png)
 
+Les OU du marketing servent ensuite à [tester les GPO utilisateur et ordinateur](06-configuration-gpo.md#accès-au-panneau-de-configuration).
+
 ## Imbrication des groupes avec AGDLP
 
 J’ai ajouté `GG_RH` comme membre de `DL_RH_RW`. C’est l’imbrication prévue par **AGDLP** (*Accounts → Global groups → Domain Local groups → Permissions*). Les comptes RH ont vocation à rejoindre `GG_RH`, et les droits de lecture et d’écriture (*Read/Write*) seront attribués à `DL_RH_RW` sur la ressource concernée.

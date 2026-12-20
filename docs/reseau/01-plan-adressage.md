@@ -3,6 +3,8 @@
 On utilise un pool d’adresses IP privées non routables sur Internet,
 défini par la RFC 1918.
 
+Le calcul du découpage est détaillé dans le [raisonnement du plan d’adressage](02-raisonnement-plan-adressage.md#réseau).
+
 ## Réseau principal
 
 Réseau principal : 10.0.0.0/22
@@ -38,7 +40,7 @@ Plage : 10.0.0.0 à 10.0.3.255
 | LINUX01 (prévu) | 10.0.1.30 | Serveurs | Statique |
 | TICKETING1 (prévu) | 10.0.1.40 | Serveurs | Statique |
 | ADMIN01 (prévu) | 10.0.2.10 | Administration réseau | Statique |
-| CLIENT01 (prévu) | 10.0.0.1 | Postes | DHCP |
+| PC01 | Attribuée dynamiquement | Postes | [DHCP](../windows/04-installation-configuration-dhcp.md#vérification-du-dhcp-sur-le-client) |
 
 ### Convention d'adressage du réseau serveurs
 

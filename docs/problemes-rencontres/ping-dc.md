@@ -10,14 +10,14 @@ Mon premier poste client ainsi que mon routeur sont eux en capacité de le ping 
 
 J'ai donc vérifié que le pare-feu Windows autorisait bien le trafic sortant **« Echo Request - ICMPv4-Out »**. La règle entrante **« Echo Request - ICMPv4-In »** était déjà activée, puisque le DC répondait aux pings provenant d'autres machines.
 
-Après avoir écarté un problème lié aux machines et à leurs pare-feu, mon diagnostic m'a amené à suspecter le routeur, et plus particulièrement le sous-réseau dédié aux serveurs : **10.0.1.0/24**.
+Après avoir écarté un problème lié aux machines et à leurs pare-feu, mon diagnostic m'a amené à suspecter le routeur, et plus particulièrement le [sous-réseau dédié aux serveurs](../reseau/01-plan-adressage.md#sous-réseaux) `10.0.1.0/24`.
 
-Pour vérifier cette hypothèse, j'ai connecté mon client au VMnet correspondant à ce sous-réseau, puis modifié son adresse IP en conséquence. Le résultat était identique : **impossible d'effectuer un ping vers le routeur**.
+Pour vérifier cette hypothèse, j'ai connecté mon client au [VMnet correspondant à ce sous-réseau](../reseau/03-configuration-vmware.md#réseaux-virtuels), puis modifié son adresse IP en conséquence. Le résultat était identique : **impossible d'effectuer un ping vers le routeur**.
 
 ![Test réseau 2](images/ping-dc/test-client-serveurs.png)
 
 Cela m'a permis de vérifier que l'incident était dû à la configuration de mes sous-réseaux.
-Je me suis alors rendu sur l'interface de configuration de mon routeur. En effet, par défaut il n'y avait aucune règle d'autorisatoin présente pour mes interfaces "OPT" ce qui n'était pas le cas pour le LAN (j'utilise les OPT et Lan de la même façon dans ce lab)
+Je me suis alors rendu sur l’interface des [règles de pare-feu de pfSense](../reseau/04-configuration-pfsense.md#règles-de-pare-feu). En effet, par défaut il n'y avait aucune règle d'autorisatoin présente pour mes interfaces "OPT" ce qui n'était pas le cas pour le LAN (j'utilise les OPT et Lan de la même façon dans ce lab)
 
 ![Test réseau 2](images/ping-dc/absence-regles.png)
 
