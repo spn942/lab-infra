@@ -21,7 +21,7 @@ Quelques idées, en suivant les cours de Microsoft Learn (Préparation de l'AZ 8
 - [X] [Installer les outils RSAT](../windows/07-installation-rsat-pc01.md)
 - [X] Tester RSoP (`rsop.msc`) et [vérifier les GPO avec `gpresult`](../windows/06-configuration-gpo.md#vérification-côté-ordinateur)
 - [X] [Partage SMB et permissions NTFS](../windows/11-configuration-serveur-de-fichiers.md)
-- [ ] Déployer une application par GPO
+- [ ] Déployer une application et lecteur réseau par GPO
 - [ ] Ajouter un client Linux
 - [ ] IIS
 - [ ] Sauvegarde
