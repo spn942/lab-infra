@@ -1,12 +1,10 @@
 # Lab Infra Hybride AD/Entra ID
 
-Ce laboratoire a pour objectif de revoir Windows Server en ajoutant les notions de la certification AZ-802.
+Ce laboratoire a pour objectif de revoir Windows Server en ajoutant les notions de la certification AZ-802 (dont Microsoft Azure). Il servira également de support pour pratiquer les notions des différents parcours d'apprentissage.
 
 Du réseau sera également intégré pour revoir ce que j'ai fait en formation et acquérir de nouvelles compétences.
 
-Dans un second temps, toujours en suivant les modules de préparation à cette certification, l'objectif sera de découvrir Azure, voire de l'administrer (AZ-104).
-
-Enfin, bien plus tard, je souhaiterais découvrir et comprendre le DevOps, ou essayer de mettre en place certains workflows en lien avec les outils de ticketing / logiciels de gestion des identités, notamment pour la gestion des onboardings ou des tâches pouvant être automatisées.
+Je souhaite aussi approfondir certaines notions de Windows Server, notamment IIS et Microsoft Configuration Manager (SCCM). Dans un second lab, je prévois de découvrir le DevOps et d’expérimenter des workflows liés au ticketing et à la gestion des identités, par exemple pour automatiser la création des comptes à l’arrivée de nouveaux utilisateurs. [Approfondissements](docs/feuille-de-route/approfondissements.md)
 
 
 ## Technologies utilisées
@@ -20,9 +18,14 @@ Enfin, bien plus tard, je souhaiterais découvrir et comprendre le DevOps, ou es
 
 **Prévues :** GNS3, Microsoft Azure.
 
-## Documentation
+## Progression de la formation
 
-- [Feuille de route](docs/feuille-de-route/route.md)
+1. [AZ-802 Windows Server](docs/feuille-de-route/suivi-formation-az-802.md)
+2. [AZ-802 Microsoft Azure](docs/feuille-de-route/suivi-formation-az-802.md#voir-microsoft-azure)
+
+## Documentation — étapes réalisées
+
+- [TOUTES les étapes réalisées dans le lab](docs/feuille-de-route/etapes-realisees.md)
 
 ### Réseau
 
@@ -43,6 +46,7 @@ Enfin, bien plus tard, je souhaiterais découvrir et comprendre le DevOps, ou es
 8. [Commandes PowerShell](docs/windows/08-commandes-powershell.md)
    - [Exercices PowerShell Active Directory — avec les notes](docs/windows/exercices/exercices-powershell-ad.md)
    - [Exercices PowerShell Active Directory — sans les notes](docs/windows/exercices/exercices-powershell-ad-sans-notes.md)
+   - [Révision PowerShell Active Directory — 22 décembre 2026](docs/windows/exercices/exercices-powershell-ad-revision-22-12-2026.md)
 9. [Prise de notes Active Directory](docs/windows/09-prise-de-notes-active-directory.md)
 10. [Montage et initialisation du disque de données](docs/windows/10-montage-initialisation-disque.md)
 11. [Configuration du serveur de fichiers](docs/windows/11-configuration-serveur-de-fichiers.md)
