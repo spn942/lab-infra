@@ -59,3 +59,5 @@ Sur `PC01`, `gpresult /scope computer /r` confirme que le compte ordinateur se t
 ![Rapport gpresult confirmant que la GPO verrouillage_express est appliquée à PC01](images/gpo-verification-gpresult-verrouillage-express.png)
 
 Le diagnostic et la correction sont détaillés dans la [note sur la GPO de verrouillage](../problemes-rencontres/gpo-verrouillage-express.md).
+
+[Suite — Partie 2 : mapper automatiquement un lecteur réseau par GPO](06-2-mappage-lecteur-reseau-gpo.md)

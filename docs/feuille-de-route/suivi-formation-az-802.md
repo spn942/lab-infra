@@ -4,7 +4,7 @@ Progression en suivant les parcours Microsoft Learn pour préparer l'AZ-802, pui
 
 L'ordre des cinq premiers parcours et de leurs modules on-premise reprend `Parcours_on_premise.pdf`. Les exercices sont rattachés aux modules correspondants. Les parcours AZ-802 de sécurité et de dépannage sont ajoutés à la suite.
 
-**Priorité actuelle :** terminer le déploiement d'une application et le mappage d'un lecteur réseau par GPO, faire un court exercice de création d'utilisateurs depuis un CSV, puis reprendre les cours. Les autres manipulations sont à réaliser progressivement, sans bloquer la progression vers Azure.
+**Priorité actuelle :** terminer le déploiement d'une application par GPO, faire un court exercice de création d'utilisateurs depuis un CSV, puis reprendre les cours. Les autres manipulations sont à réaliser progressivement, sans bloquer la progression vers Azure.
 
 **Travaux préparatoires réalisés (hors parcours)**
 
@@ -43,9 +43,9 @@ L'ordre des cinq premiers parcours et de leurs modules on-premise reprend `Parco
 
 - [x] Tester RSoP (`rsop.msc`) et [vérifier les GPO avec `gpresult`](../windows/06-configuration-gpo.md#vérification-côté-ordinateur)
 - [ ] Déployer une application MSI par GPO
-- [ ] Mapper automatiquement un lecteur réseau par GPO (Group Policy Preferences)
+- [x] [Mapper automatiquement un lecteur réseau par GPO (Group Policy Preferences)](../windows/06-2-mappage-lecteur-reseau-gpo.md)
 - [ ] Tester et diagnostiquer un conflit de GPO (héritage et filtrage de sécurité)
-- [ ] Tester la redirection de dossiers vers un partage SMB
+- [ ] Tester la redirection de dossiers vers un partage SMB ([configuration de la GPO](../windows/06-3-redirection-dossier-gpo.md))
 
 ### [Gérer les fonctionnalités avancées d'AD DS](https://learn.microsoft.com/fr-fr/training/modules/manage-advanced-features-of-ad-ds/)
 

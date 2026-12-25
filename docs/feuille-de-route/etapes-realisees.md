@@ -96,3 +96,7 @@
 - [x] Révision le lendemain : recherche et filtrage, imbrication des groupes Achats et administration du compte Alice Anderson. [Révision du 22 décembre 2026](../windows/exercices/exercices-powershell-ad-revision-22-12-2026.md)
 
 [Commandes PowerShell utilisées dans le lab](../windows/08-commandes-powershell.md) · [Suivi de la formation AZ-802](suivi-formation-az-802.md)
+
+## 12. Mapper automatiquement un lecteur réseau par GPO
+
+- [x] Liaison de la GPO à l’OU RH_users, mappage de PARTAGE sur P: et validation dans la session de Frank Foster. [Mappage automatique par GPO](../windows/06-2-mappage-lecteur-reseau-gpo.md)
