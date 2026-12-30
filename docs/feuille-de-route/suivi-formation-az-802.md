@@ -44,8 +44,7 @@ L'ordre des cinq premiers parcours et de leurs modules on-premise reprend `Parco
 - [x] Tester RSoP (`rsop.msc`) et [vérifier les GPO avec `gpresult`](../windows/06-configuration-gpo.md#vérification-côté-ordinateur)
 - [ ] Déployer une application MSI par GPO
 - [x] [Mapper automatiquement un lecteur réseau par GPO (Group Policy Preferences)](../windows/06-2-mappage-lecteur-reseau-gpo.md)
-- [ ] Tester et diagnostiquer un conflit de GPO (héritage et filtrage de sécurité)
-- [ ] Tester la redirection de dossiers vers un partage SMB ([configuration de la GPO](../windows/06-3-redirection-dossier-gpo.md))
+- [x] Tester la redirection de dossiers vers un partage SMB ([configuration de la GPO](../windows/06-3-redirection-dossier-gpo.md))
 
 ### [Gérer les fonctionnalités avancées d'AD DS](https://learn.microsoft.com/fr-fr/training/modules/manage-advanced-features-of-ad-ds/)
 

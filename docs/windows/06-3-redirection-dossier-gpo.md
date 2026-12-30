@@ -26,7 +26,20 @@ Je lance `gpupdate` sur la session de Frank. L’avertissement indique que la re
 
 ![Avertissement gpupdate sur la redirection au prochain démarrage ou à la prochaine connexion](images/gpo-redirection-documents-gpupdate.png)
 
+## Test de création
+
+Malgré le redémarrage, la redirection de dossier ne fonctionnait pas. [Dépannage de la GPO](../problemes-rencontres/gpo-redirection-dossier.md)
+
+En suivant les instructions pour créer une cohérence dans les paramètres de la GPO, la redirection de dossier a fini par fonctionner, comme en atteste le test de création ci-dessous.
+
+![Test de création dans l’Explorateur de fichiers](images/gpo-redirection-test-documents.png)
+
+Ensuite, lorsque l’on vérifie sur le lecteur réseau, les fichiers se trouvent également à l’emplacement dédié à Frank Foster, comme ci-dessous.
+
+![Fichiers à l’emplacement dédié à Frank Foster sur le lecteur réseau](images/gpo-redirection-fichiers-lecteur.png)
+
 ## Sources
 
 - [Microsoft Learn — Configurer la redirection de dossiers avec une GPO](https://learn.microsoft.com/fr-fr/windows-server/storage/folder-redirection/folder-redirection-using-group-policy)
+- [Microsoft Learn — Guide de troubleshooting](https://learn.microsoft.com/en-us/troubleshoot/windows-client/networking/redirect-users-documents-folder-to-their-home-directory-fail)
 - [RDR-IT — Redirection de dossier utilisateur par GPO](https://rdr-it.com/gpo-redirection-de-dossier-utilisateur/)

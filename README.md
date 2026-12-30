@@ -39,6 +39,7 @@ Je souhaite aussi approfondir certaines notions de Windows Server, notamment IIS
 5. [Création des OU et des groupes Active Directory](docs/windows/05-creation-groupes-et-ous.md)
 6. [Premiers réglages de stratégie de groupe (GPO)](docs/windows/06-configuration-gpo.md)
    - [GPO — partie 2 : mappage automatique d’un lecteur réseau](docs/windows/06-2-mappage-lecteur-reseau-gpo.md)
+   - [GPO — partie 3 : redirection du dossier Documents](docs/windows/06-3-redirection-dossier-gpo.md)
 7. [Installation des outils RSAT sur PC01](docs/windows/07-installation-rsat-pc01.md)
 8. [Commandes PowerShell](docs/windows/08-commandes-powershell.md)
    - [Exercices PowerShell Active Directory — avec les notes](docs/windows/exercices/exercices-powershell-ad.md)
@@ -52,6 +53,7 @@ Je souhaite aussi approfondir certaines notions de Windows Server, notamment IIS
 
 - [Diagnostic et résolution du problème de ping depuis DC01](docs/problemes-rencontres/ping-dc.md)
 - [GPO de verrouillage absente de gpresult](docs/problemes-rencontres/gpo-verrouillage-express.md)
+- [Dépannage de la GPO de redirection de dossier](docs/problemes-rencontres/gpo-redirection-dossier.md)
 
 
 ## Progression (pratique) de la formation. Les notes sont prises sur un autre support.
