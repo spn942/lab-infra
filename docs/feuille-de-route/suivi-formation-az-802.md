@@ -42,7 +42,7 @@ L'ordre des cinq premiers parcours et de leurs modules on-premise reprend `Parco
 ### [Implémenter des objets de stratégie de groupe](https://learn.microsoft.com/fr-fr/training/modules/implement-group-policy-objects/)
 
 - [x] Tester RSoP (`rsop.msc`) et [vérifier les GPO avec `gpresult`](../windows/06-configuration-gpo.md#vérification-côté-ordinateur)
-- [ ] Déployer une application MSI par GPO
+- [X] Déployer une application MSI par GPO
 - [x] [Mapper automatiquement un lecteur réseau par GPO (Group Policy Preferences)](../windows/06-2-mappage-lecteur-reseau-gpo.md)
 - [x] Tester la redirection de dossiers vers un partage SMB ([configuration de la GPO](../windows/06-3-redirection-dossier-gpo.md))
 
@@ -55,7 +55,7 @@ L'ordre des cinq premiers parcours et de leurs modules on-premise reprend `Parco
 ### [Décrire les outils d'administration de Windows Server](https://learn.microsoft.com/fr-fr/training/modules/describe-windows-server-administration-tools/)
 
 - [x] [Installer les outils RSAT](../windows/07-installation-rsat-pc01.md)
-- [ ] Découvrir Windows Admin Center
+- [X] Découvrir Windows Admin Center
 - [ ] Tester l'administration à distance à l'aide de PowerShell et WinRM
 
 ### [Just Enough Administration sous Windows Server (JEA)](https://learn.microsoft.com/fr-fr/training/modules/just-enough-administration-windows-server/)
@@ -167,7 +167,7 @@ Les deux parcours suivants font également partie du programme AZ-802, mais ne f
 
 ### [Gérer et surveiller les journaux des événements Windows Server](https://learn.microsoft.com/fr-fr/training/modules/manage-monitor-event-logs/)
 
-- [ ] Consulter les journaux et créer des vues personnalisées dans Event Viewer
+- [X] Consulter les journaux et créer des vues personnalisées dans Event Viewer
 
 ### [Implémenter l'audit et les diagnostics de Windows Server](https://learn.microsoft.com/fr-fr/training/modules/implement-windows-server-auditing-diagnostics/)
 

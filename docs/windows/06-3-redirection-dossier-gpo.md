@@ -38,6 +38,8 @@ Ensuite, lorsque l’on vérifie sur le lecteur réseau, les fichiers se trouven
 
 ![Fichiers à l’emplacement dédié à Frank Foster sur le lecteur réseau](images/gpo-redirection-fichiers-lecteur.png)
 
+[Suite — Partie 4 : déploiement d’OpenOffice](06-4-deploiement-application-gpo-openoffice.md)
+
 ## Sources
 
 - [Microsoft Learn — Configurer la redirection de dossiers avec une GPO](https://learn.microsoft.com/fr-fr/windows-server/storage/folder-redirection/folder-redirection-using-group-policy)
